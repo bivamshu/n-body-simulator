@@ -1,0 +1,19 @@
+* { box-sizing: border-box }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #070912; color: #dfe5f5; font: 14px/1.45 system-ui, sans-serif }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: crosshair }
+aside { position: fixed; top: 16px; left: 16px; width: 250px; max-height: calc(100% - 32px); overflow: auto; padding: 16px; background: rgba(16, 20, 36, .88); border: 1px solid #283150; border-radius: 10px }
+h1 { margin: 0 0 12px; font-size: 18px }
+p { margin: 0 0 12px; color: #a9b3cf }
+label { display: block; margin-bottom: 10px }
+output { float: right; color: #a9b3cf }
+select, input[type=range] { display: block; width: 100%; margin-top: 4px }
+select, button { padding: 6px 8px; color: inherit; background: #1b2340; border: 1px solid #35406a; border-radius: 6px; font: inherit }
+button { flex: 1; cursor: pointer }
+button:hover { background: #26315a }
+:focus-visible { outline: 2px solid #70b8ff; outline-offset: 1px }
+.row { display: flex; gap: 8px; margin-bottom: 12px }
+.check { display: flex; gap: 8px; align-items: center }
+dl { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; margin: 12px 0; padding-top: 12px; border-top: 1px solid #283150 }
+dd { margin: 0; font-variant-numeric: tabular-nums }
+.help { margin: 0; font-size: 12px }
+@media (max-width: 600px) { aside { top: auto; bottom: 8px; left: 8px; right: 8px; width: auto; max-height: 38% } }

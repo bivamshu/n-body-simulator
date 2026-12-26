@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>N-body simulator</title>
+  <meta name="description" content="Gravity in the browser: galaxies, planets and three-body orbits.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='7' fill='%23ffc857'/><circle cx='27' cy='9' r='3' fill='%2370b8ff'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="space"></canvas>
+  <aside>
+    <h1>N-body simulator</h1>
+    <label>Scene <select id="scene"></select></label>
+    <p id="about"></p>
+    <div class="row"><button id="play">Pause</button><button id="reset">Restart</button></div>
+    <label>Speed <output id="speedValue"></output><input id="speed" type="range" min="0.2" max="4" step="0.1" value="1"></label>
+    <label>Forces <select id="method"><option value="direct">Every pair</option><option value="tree">Barnes-Hut tree</option></select></label>
+    <label>Tree opening angle <output id="thetaValue"></output><input id="theta" type="range" min="0" max="1.5" step="0.1" value="0.6"></label>
+    <label>Mass of new bodies <select id="mass"><option value="0.01">Light</option><option value="1" selected>Medium</option><option value="10">Heavy</option></select></label>
+    <label class="check"><input id="trails" type="checkbox"> Trails</label>
+    <label class="check"><input id="tree" type="checkbox"> Show the tree</label>
+    <dl>
+      <dt>Bodies</dt><dd id="count">–</dd>
+      <dt>Time</dt><dd id="time">–</dd>
+      <dt>Energy drift</dt><dd id="drift">–</dd>
+      <dt>Frames a second</dt><dd id="fps">–</dd>
+    </dl>
+    <p class="help">Drag back and let go to launch a body. Scroll to zoom, Shift-drag to move, Space to pause.</p>
+  </aside>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
